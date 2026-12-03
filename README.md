@@ -62,7 +62,7 @@ Hands-on learning focused on reconnaissance, web security testing, vulnerability
 ## Certifications & Achievements
 
 - Web Security: Find and Fix Bugs Like a Pro — Devtown Bootcamp
-- TryHackMe — Top 20% achievement
+- TryHackMe — Top 5% achievement
 - Cybersecurity Internship — Secuerium Technologies
 - Practical cybersecurity labs and CTF challenges
 
